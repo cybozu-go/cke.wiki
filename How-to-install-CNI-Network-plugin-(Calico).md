@@ -34,7 +34,7 @@ Change `calico-config` in `calico.yaml` as following.
 
 ```yaml
 data:
-  etcd_endpoints: "https://cke-etcd.kube-system.svc:2379"
+  etcd_endpoints: "https://`YOUR_ETCD_HOST`:2379"
   etcd_ca: "/calico-secrets/etcd-ca"
   etcd_cert: "/calico-secrets/etcd-cert"
   etcd_key: "/calico-secrets/etcd-key"
